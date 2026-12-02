@@ -173,7 +173,6 @@ Yoruba masquerades (Egungun)
 Bosch triptychs
 Persian gardens
 Gutenberg printing press
-Isadora Duncan
 Genghis Khan’s empire
 Byzantine mosaics of Ravenna
 Zoroastrian fire temples
@@ -198,7 +197,6 @@ Polynesian wayfinding stars
 Pythagorean theorem in Euclid
 Maya ballcourts
 Romanticism in painting
-Petra
 Joan of Arc
 Kraftwerk
 Fibonacci sequence
@@ -330,7 +328,6 @@ Dragon’s Blood tree
 Kākāpō
 Rosetta (spacecraft)
 Turing machine
-Ada Lovelace
 Enigma machine
 Bletchley Park
 Lapita culture
@@ -696,7 +693,6 @@ Republic of Molossia
 Freetown Christiania
 Zomia (anthropology)
 Potemkin village
-Tulip mania
 South Sea Bubble
 Mississippi Company bubble
 GameStop short squeeze
@@ -717,18 +713,15 @@ Mandela effect
 Buttered cat paradox
 ‘Oumuamua
 Tabby’s Star
-Voyager Golden Record
 Codex Gigas (Devil’s Bible)
 Voyages of Zheng He
 Sutton Hoo ship burial
-Göbekli Tepe
 Derinkuyu underground city
 Vinland map (controversy)
 Franklin’s lost expedition
 HMS Terror (ship)
 Inuit oral history and the Franklin expedition
 Antikythera shipwreck (broader site)
-Piri Reis map
 Tambora eruption cultural effects (“Frankenstein” summer)
 1816 United States presidential election (weirdness of the Era of Good Feelings)
 The Cadaveric spasm debate
@@ -818,3 +811,1554 @@ New Coke
 Crystal Pepsi
 Aerogel
 Non-Newtonian fluid cornstarch walkways
+French Revolution
+American Revolution
+Cold War
+Fall of the Berlin Wall
+World War I
+World War II
+Roman Empire
+Code of Hammurabi
+Spartacus
+Suffragette movement
+Theory of evolution
+DNA
+Human Genome Project
+Germ theory of disease
+Penicillin
+General relativity
+Quantum mechanics
+Maxwell’s equations
+Electricity
+Vaccination
+Apollo 11
+Space Shuttle
+International Space Station
+Saturn V
+Hubble Space Telescope
+James Webb Space Telescope
+Curiosity rover
+Voyager 2
+Solar eclipse
+Kuiper belt
+Sistine Chapel
+Michelangelo
+Leonardo da Vinci
+The Last Supper
+The Starry Night
+Impressionism
+Renaissance
+Neoclassicism
+Colossus of Rhodes
+Pantheon Paris
+William Shakespeare
+Hamlet
+Nineteen Eighty-Four
+To Kill a Mockingbird
+The Lord of the Rings
+The Iliad
+Aristotle
+Existentialism
+The Republic
+Magical realism
+The Rolling Stones
+Beyoncé
+The Simpsons
+Star Wars
+The Godfather
+Casablanca
+Marvel Cinematic Universe
+Bollywood
+Jazz
+Hip hop
+FIFA World Cup
+Olympic Games
+Super Bowl
+World Series
+Tour de France
+Cricket
+Chess
+Poker
+Monopoly
+Formula One
+Grand Canyon
+Niagara Falls
+Sahara
+Amazon rainforest
+Himalayas
+Yellowstone National Park
+Great Lakes
+Mediterranean Sea
+Venice
+Kyoto
+Pizza
+Coffee
+Chocolate
+Tea
+Beer
+Wine
+Street food
+Fast food
+Fashion
+Tattoos
+Florida Man
+Rickrolling
+Boaty McBoatface
+Jumping the shark
+List of common misconceptions
+List of Internet phenomena
+Murphy’s law
+Occam’s razor
+Infinite monkey theorem
+Potato paradox
+Industrial Revolution
+Printing press
+Internet
+Smartphone
+Artificial intelligence
+Machine learning
+Stock market
+Great Depression
+New Deal
+Baroque
+Gothic architecture
+Isaac Newton
+Nikola Tesla
+Thomas Edison
+Alan Turing
+Eiffel Tower
+Statue of Liberty
+Galápagos Islands
+Giza pyramid complex
+Ancient Egypt
+United Nations
+Human rights
+Democracy
+Capitalism
+Socialism
+Supply and demand
+Inflation
+Pythagorean theorem
+Prime number
+Photosynthesis
+Big Bang
+CRISPR
+Renewable energy
+Solar power
+Steam engine
+Automobile
+Airplane
+Anesthesia
+X-ray
+Insulin
+Cybersecurity
+Cloud computing
+Open-source software
+Linux
+Git
+Blockchain
+English language
+Japanese language
+American Sign Language
+Pop art
+Andy Warhol
+Banksy
+Graffiti
+Taylor Swift
+Queen (band)
+Elvis Presley
+Madonna
+Nintendo
+Apple Inc.
+Google
+Microsoft
+iPhone
+PlayStation
+Super Mario Bros.
+Pokémon
+The Dark Knight
+Titanic (1997 film)
+Jurassic Park
+Harry Potter
+Pride and Prejudice
+Sherlock Holmes
+Bigfoot
+Emoji
+Reddit
+YouTube
+American Civil War
+Spanish Civil War
+Russian Revolution
+Unification of Germany
+Unification of Italy
+Industrialization in Japan
+Age of Exploration
+Columbian Exchange
+Renaissance humanism
+Scientific Revolution
+Enlightenment
+Napoleonic Wars
+Trail of Tears
+Emancipation Proclamation
+Great Migration (African American)
+Roaring Twenties
+Prohibition in the United States
+Moon landing hoax conspiracy theory
+Watergate scandal
+Iranian Revolution
+Fall of the Soviet Union
+European Union
+Euro
+Brexit
+NATO
+Geneva Conventions
+Universal Declaration of Human Rights
+UNESCO World Heritage Site
+Green Revolution
+Climate change
+Greenhouse effect
+Ozone layer
+DNA fingerprinting
+Human evolution
+Homo sapiens
+Neanderthal
+Mitochondria
+Cell theory
+Chemical bonding
+Photosynthesis light-dependent reactions
+Natural selection in action
+Speciation
+Extinction event
+Dinosaurs
+Mass extinction
+Archaeopteryx
+Continental drift
+Supercontinent Pangaea
+Earth's magnetic field
+El Niño–Southern Oscillation
+Coral reef
+Biodiversity
+Ecology
+Food chain
+Carbon cycle
+Greenhouse gas
+Renewable resource
+Hydroelectricity
+Wind power
+Geothermal energy
+Nuclear power
+Semiconductor
+Transistor
+Microprocessor
+Moore's law
+Quantum computing
+Virtual reality
+Augmented reality
+3D printing
+Robotics
+Drones
+Wi-Fi
+Bluetooth
+USB
+JPEG
+MP3
+Streaming media
+Podcast
+Memes
+Social media
+Online privacy
+Net neutrality
+Cyberbullying
+Digital divide
+Crowdfunding
+Cryptography
+Public key cryptography
+Hash function
+Captcha
+Video game console
+Esports
+Speedrunning
+Prisoner's dilemma
+Behavioral economics
+Prospect theory
+Prison reform
+Universal basic income
+Minimum wage
+Gig economy
+Supply chain
+Just-in-time manufacturing
+Lean manufacturing
+Six Sigma
+Project management
+Agile software development
+Scrum (software development)
+Kanban
+Design thinking
+User experience
+Human–computer interaction
+Graphic design
+Typography
+Sans-serif
+Helvetica
+Color theory
+Golden age of Hollywood
+Film noir
+Western (genre)
+Animation
+Anime
+Manga
+Comic book
+Superhero
+Stand-up comedy
+Satire
+Parody
+Reality television
+Late-night talk show
+Game show
+Documentary film
+Film soundtrack
+Broadway theatre
+Musical theatre
+Opera
+Classical music
+Symphony
+Piano
+Electric guitar
+Synthesizer
+Turntablism
+Sampling (music)
+Breakdancing
+Graffiti art
+Street photography
+Photojournalism
+World Press Photo
+National Geographic
+Travel photography
+Time-lapse photography
+Stop motion
+CGI
+Special effects
+Stunt
+Parkour
+Skateboarding
+Snowboarding
+Surfing
+Rock climbing
+Mountaineering
+Scuba diving
+Marathon
+Triathlon
+Soccer tactics
+Basketball
+American football
+Tennis
+Golf
+Baseball
+Rugby union
+Rugby league
+Table tennis
+Badminton
+Volleyball
+Ice hockey
+Figure skating
+Gymnastics
+Yoga
+Meditation
+Mindfulness
+Cognitive behavioral therapy
+Placebo effect
+Pygmalion effect
+Confirmation bias
+Prison experiment
+Marshmallow test
+Nature versus nurture
+Personality psychology
+Big Five personality traits
+Introversion and extraversion
+Sleep
+Circadian rhythm
+Dream
+Lucid dream
+Jet lag
+Nutrition
+Vitamins
+Protein
+Carbohydrate
+Fat
+Dietary fiber
+Vegetarianism
+Veganism
+Gluten-free diet
+Food allergy
+Lactose intolerance
+Probiotic
+Fermentation
+Cheese
+Bread
+Pasta
+Dim sum
+Curry
+Taco
+Barbecue
+Ice cream
+Cheeseburger
+Hot dog
+French fries
+Ketchup
+Mayonnaise
+Peanut butter
+Nutella
+Breakfast cereal
+Pancake
+Waffle
+Sandwich
+Soup
+Salad
+Burrito
+Fried chicken
+Doughnut
+Bagel
+Pretzel
+Popcorn
+Chocolate milk
+Energy drink
+Cocktail
+Whisky
+Vodka
+Tequila
+Sake
+Champagne
+Hangover
+Beer pong
+Toilet paper
+Bidet
+Bathrobe
+Slippers
+Umbrella
+Sunscreen
+Toothpaste
+Toothbrush
+Shampoo
+Deodorant
+Mascara
+Nail polish
+Perfume
+Tattoo removal
+Piercing
+Hair dye
+Hairstyle
+Beard
+Mustache
+Lipstick
+Jeans
+Sneakers
+High heels
+Little black dress
+Tuxedo
+Suit (clothing)
+Necktie
+Bow tie
+Watch
+Jewellery
+Smartwatch
+Backpack
+Wallet
+Credit card
+Debit card
+ATM
+Mortgage
+Credit score
+Insurance
+Health insurance
+Travel insurance
+Life insurance
+Retirement plan
+Pension
+Stock market crash
+Bull market
+Bear market
+Mutual fund
+Index fund
+Exchange-traded fund
+Hedge fund
+Private equity
+Venture capital
+Startup company
+Business model
+Economies of scale
+Network effect
+Two-sided market
+Freemium
+Subscription business model
+Advertising
+Public relations
+Brand
+Trademark
+Patent
+Copyright
+Fair use
+Freedom of speech
+Censorship
+Propaganda
+Conspiracy theory
+Urban legend
+Creepypasta
+Haunted house
+Ghost
+Vampire
+Werewolf
+Zombie
+Witchcraft
+Tarot
+Astrology
+Mythology
+Greek mythology
+Norse mythology
+Egyptian mythology
+Folklore
+Fairy tale
+Legend
+Hero's journey
+Archetype
+Monomyth
+Rosetta Stone
+Mohenjo-daro
+Angkor Wat
+Easter Island
+Boston Tea Party
+Spanish Armada
+Mayflower
+Lewis and Clark Expedition
+California Gold Rush
+Suez Canal
+Panama Canal
+Transcontinental Railroad
+Great Chicago Fire
+Salem witch trials
+Fukushima Daiichi nuclear disaster
+Three Mile Island accident
+Deepwater Horizon oil spill
+Mount Vesuvius
+Roswell incident
+Area 51
+Manhattan Project
+Cuban Missile Crisis
+Vietnam War
+Korean War
+Versailles
+Louvre
+Serengeti National Park
+Victoria Falls
+Antarctica
+International Date Line
+Prime Meridian
+Equator
+Daylight saving time
+Leap year
+Metric system
+SI units
+Large Hadron Collider
+Schrödinger's cat
+Heisenberg uncertainty principle
+mRNA vaccine
+Antibiotic resistance
+Microbiome
+Spanish flu
+COVID-19 pandemic
+Ebola virus disease
+HIV/AIDS
+Smallpox
+Polio
+Malaria
+Cholera
+Tsunami
+Volcano
+Tornado
+Hurricane
+Monsoon
+Aurora
+Comet
+Asteroid
+Meteor shower
+Constellation
+Milky Way
+Andromeda Galaxy
+Exoplanet
+SETI
+Drake equation
+Dyson sphere
+Kardashev scale
+Space colonization
+Paper
+Compass
+Gunpowder
+Wheel
+Stirrup
+Sailing ship
+Steam locomotive
+Electric motor
+Light bulb
+Telephone
+Radio
+Television
+Personal computer
+Email
+World Wide Web history
+Jet engine
+Concorde
+Boeing 747
+Airbus A380
+Skyscraper
+Empire State Building
+Burj Khalifa
+Sydney Opera House
+Brooklyn Bridge
+Hoover Dam
+Channel Tunnel
+International Space Station life
+Space debris
+Hubble Deep Field
+Pale Blue Dot
+Overview effect
+Agriculture
+Domestication of the horse
+Spice trade
+Salt
+Money
+Coinage
+Paper money
+Banking
+Central bank
+Federal Reserve
+Stock exchange
+Wall Street
+Dow Jones Industrial Average
+S\&P 500
+Great Recession
+Dot-com bubble
+Housing bubble
+Gold standard
+Bretton Woods system
+Income inequality
+Universal healthcare
+Public education
+Public library
+Encyclopedia
+Oxford English Dictionary
+Etymology
+Loanword
+Alphabet
+Egyptian hieroglyphs
+Greek alphabet
+Latin alphabet
+Runes
+Calligraphy
+Movable type
+Typewriter
+Photography
+Kodak
+Polaroid
+Digital camera
+Selfie
+Meme
+Viral video
+Academy Awards
+Cannes Film Festival
+Method acting
+CGI in film
+Pixar
+Disney Renaissance
+Looney Tunes
+Sesame Street
+MTV
+Saturday Night Live
+The Tonight Show
+Sitcom
+Streaming television
+Binge-watching
+Graphic novel
+Superman
+Batman
+Spider-Man
+Wonder Woman
+X-Men
+Olympic torch
+Paralympic Games
+UEFA Champions League
+Wimbledon
+NBA
+NFL
+MLB
+NHL
+Cricket World Cup
+Rugby World Cup
+The Last Supper (Leonardo)
+Sistine Chapel ceiling
+Girl with a Pearl Earring
+The Scream
+The Persistence of Memory
+The Birth of Venus
+The Garden of Earthly Delights
+Water Lilies (Monet series)
+Nighthawks (painting)
+American Gothic
+The Great Wave off Kanagawa
+Campbell's Soup Cans
+Fountain (Duchamp)
+The Thinker
+Venus de Milo
+Winged Victory of Samothrace
+David (Michelangelo)
+Book of Kells
+Elgin Marbles
+Mask of Tutankhamun
+Nefertiti Bust
+Sutton Hoo
+Lewis chessmen
+Gutenberg Bible
+Domesday Book
+Declaration of Independence
+Vincent van Gogh
+Claude Monet
+Johannes Vermeer
+Georgia O'Keeffe
+Jackson Pollock
+Hokusai
+The Kiss (Klimt)
+Cubism
+Art Deco
+Bauhaus
+Pre-Raphaelite Brotherhood
+Fresco
+Mosaic
+Stained glass
+Tattoo
+Great Sphinx of Giza
+Parthenon
+Pantheon, Rome
+Hagia Sophia
+Leaning Tower of Pisa
+Neuschwanstein Castle
+Tower of London
+Big Ben
+Buckingham Palace
+Palace of Versailles
+Kremlin
+Saint Basil's Cathedral
+Potala Palace
+Tower Bridge
+Mount Rushmore
+Christ the Redeemer (statue)
+Alcatraz Island
+Troy
+Babylon
+Lighthouse of Alexandria
+Atlantis
+Shangri-La
+Camelot
+Çatalhöyük
+Timbuktu
+Carcassonne
+Dubrovnik
+K2
+Kilimanjaro
+Matterhorn
+Mont Blanc
+Angel Falls
+Dead Sea
+Gobi Desert
+Atacama Desert
+Arctic
+North Pole
+South Pole
+Mariana Trench
+Nile
+Mississippi River
+Yangtze
+Ganges
+Danube
+Thames
+Lake Baikal
+Loch Ness
+Old Faithful
+Death Valley
+Okavango Delta
+Ha Long Bay
+Giant's Causeway
+White Cliffs of Dover
+Cliffs of Moher
+Northern Lights (aurora)
+Ring of Fire
+San Andreas Fault
+Mount St. Helens
+Eyjafjallajökull
+1883 eruption of Krakatoa
+1906 San Francisco earthquake
+2004 Indian Ocean earthquake and tsunami
+Hurricane Katrina
+Dust Bowl
+Titanic
+RMS Lusitania
+HMS Beagle
+Santa María (ship)
+Cutty Sark
+Vasa (ship)
+USS Constitution
+Bismarck (battleship)
+Yamato (battleship)
+HMS Victory
+Endurance (ship)
+Kon-Tiki expedition
+Apollo 13
+Yuri Gagarin
+Neil Armstrong
+Laika
+Mars rover
+Curiosity (rover)
+Space Shuttle Challenger disaster
+Space Race
+SpaceX
+Moon landing conspiracy theories
+Halley's Comet
+Solar System
+Sun
+Moon
+Mercury (planet)
+Venus
+Mars
+Jupiter
+Saturn
+Uranus
+Neptune
+Pluto
+Asteroid belt
+Oort cloud
+Supernova
+Neutron star
+Pulsar
+Dark matter
+Dark energy
+Light-year
+Speed of light
+Gravity
+Nicolaus Copernicus
+Johannes Kepler
+Stephen Hawking
+Carl Sagan
+Charles Darwin
+Gregor Mendel
+Louis Pasteur
+Alexander Fleming
+Edward Jenner
+Rosalind Franklin
+Archimedes
+Euclid
+Hippocrates
+Plato
+Socrates
+Confucius
+Sun Tzu
+The Art of War
+Laozi
+Buddha
+Niccolò Machiavelli
+The Prince
+René Descartes
+Immanuel Kant
+Friedrich Nietzsche
+Karl Marx
+The Communist Manifesto
+Adam Smith
+Sigmund Freud
+Carl Jung
+Ivan Pavlov
+Classical conditioning
+Placebo
+Déjà vu
+Synesthesia
+Stockholm syndrome
+Impostor syndrome
+Cognitive dissonance
+Maslow's hierarchy of needs
+Theory of relativity
+E=mc2
+Dmitri Mendeleev
+Atom
+Electron
+Photon
+CERN
+Nuclear fission
+Hiroshima and Nagasaki atomic bombings
+Fukushima nuclear accident
+Radioactive decay
+Carbon dating
+Pangaea
+Ice age
+Dinosaur
+Tyrannosaurus
+Triceratops
+Stegosaurus
+Pterosaur
+Mammoth
+Woolly mammoth
+Sabre-toothed cat
+Dodo
+Passenger pigeon
+Thylacine
+Megalodon
+Coelacanth
+Trilobite
+Cretaceous–Paleogene extinction event
+Fossil
+Amber
+Evolution
+Natural selection
+On the Origin of Species
+Cell (biology)
+Virus
+Bacteria
+Vaccine
+Antibiotic
+Blood type
+Heart
+Brain
+Human skeleton
+Appendix (anatomy)
+Yawn
+Hiccup
+Sneeze
+Laughter
+Left-handedness
+Fingerprint
+Twin
+Colour blindness
+Albinism
+Scurvy
+Leprosy
+Typhoid Mary
+Hippocratic Oath
+MRI
+Stethoscope
+Blood transfusion
+Organ transplantation
+Elephant
+Giraffe
+Lion
+Tiger
+Cheetah
+Snow leopard
+Polar bear
+Giant panda
+Red panda
+Koala
+Kangaroo
+Platypus
+Echidna
+Wombat
+Sloth
+Armadillo
+Anteater
+Hedgehog
+Porcupine
+Bat
+Vampire bat
+Hippopotamus
+Rhinoceros
+Zebra
+Okapi
+Camel
+Llama
+Alpaca
+Bison
+Moose
+Reindeer
+Wolf
+Red fox
+Raccoon
+Skunk
+Beaver
+Otter
+Meerkat
+Gorilla
+Chimpanzee
+Orangutan
+Bonobo
+Lemur
+Blue whale
+Humpback whale
+Sperm whale
+Orca
+Narwhal
+Beluga whale
+Dolphin
+Manatee
+Walrus
+Seal
+Penguin
+Emperor penguin
+Albatross
+Ostrich
+Emu
+Kiwi (bird)
+Flamingo
+Peacock
+Owl
+Bald eagle
+Peregrine falcon
+Hummingbird
+Woodpecker
+Parrot
+Crow
+Raven
+Pigeon
+Swan
+Pelican
+Toucan
+Chicken
+Turkey (bird)
+Octopus
+Squid
+Giant squid
+Jellyfish
+Immortal jellyfish
+Starfish
+Sea urchin
+Seahorse
+Great white shark
+Hammerhead shark
+Whale shark
+Manta ray
+Electric eel
+Pufferfish
+Anglerfish
+Piranha
+Salmon
+Clownfish
+Lobster
+Crab
+Hermit crab
+Horseshoe crab
+Axolotl
+Chameleon
+Komodo dragon
+Gecko
+Iguana
+Galápagos tortoise
+Sea turtle
+Crocodile
+Alligator
+King cobra
+Black mamba
+Anaconda
+Python
+Rattlesnake
+Poison dart frog
+Cane toad
+Honey bee
+Bumblebee
+Ant
+Leafcutter ant
+Termite
+Butterfly
+Monarch butterfly
+Moth
+Dragonfly
+Firefly
+Ladybird
+Praying mantis
+Cockroach
+Mosquito
+Housefly
+Cicada
+Locust
+Scorpion
+Tarantula
+Black widow spider
+Spider web
+Earthworm
+Snail
+Slime mold
+Mushroom
+Fly agaric
+Truffle
+Lichen
+Venus flytrap
+Pitcher plant
+Corpse flower
+Giant sequoia
+Bonsai
+Bamboo
+Cactus
+Saguaro
+Sunflower
+Tulip
+Rose
+Lotus
+Orchid
+Cherry blossom
+Dandelion
+Four-leaf clover
+Mistletoe
+Poison ivy
+Deadly nightshade
+Cannabis
+Tobacco
+Cocoa bean
+Vanilla
+Saffron
+Black pepper
+Cinnamon
+Chili pepper
+Garlic
+Onion
+Potato
+Tomato
+Banana
+Pineapple
+Avocado
+Coconut
+Durian
+Mango
+Apple
+Strawberry
+Lemon
+Olive
+Olive oil
+Rice
+Wheat
+Maize
+Soybean
+Peanut
+Sugar cane
+Honey
+Maple syrup
+Sourdough
+Neapolitan pizza
+Hamburger
+Peking duck
+Kimchi
+Tikka masala
+Guacamole
+Paella
+Croissant
+Baguette
+Parmigiano Reggiano
+Roquefort
+Fondue
+Haggis
+Fish and chips
+Full breakfast
+Chewing gum
+Coca-Cola
+Absinthe
+Espresso
+Cappuccino
+Kombucha
+Umami
+Monosodium glutamate
+Spam (food)
+Twinkie
+Fortune cookie
+Caesar salad
+Eggs Benedict
+Beef Wellington
+Pavlova (dessert)
+Crème brûlée
+Baklava
+Hummus
+Falafel
+Kebab
+Pho
+Pad thai
+Bubble tea
+Matcha
+Tofu
+Michelin Guide
+Gordon Ramsay
+Julia Child
+Romeo and Juliet
+Macbeth
+King Lear
+A Midsummer Night's Dream
+Globe Theatre
+Homer
+Iliad
+Odyssey
+Achilles
+Odysseus
+Hercules
+Zeus
+Athena
+Poseidon
+Hades
+Medusa
+Minotaur
+Pandora's box
+Icarus
+Prometheus
+Oedipus
+Narcissus
+Mount Olympus
+Thor
+Odin
+Loki
+Valhalla
+Ragnarök
+Yggdrasil
+Valkyrie
+Ra (Egyptian god)
+Anubis
+Osiris
+Isis
+Mummy
+Book of the Dead
+Pharaoh
+Cleopatra
+Tutankhamun
+Ramesses II
+Hieroglyph
+Dragon
+Unicorn
+Phoenix (mythology)
+Griffin
+Mermaid
+Kraken
+Banshee
+Leprechaun
+Fairy
+Troll
+Golem
+Yeti
+Chupacabra
+Kitsune
+Tengu
+Jinn
+King Arthur
+Excalibur
+Merlin
+Holy Grail
+Robin Hood
+Arabian Nights
+Aladdin
+Sinbad the Sailor
+Pied Piper of Hamelin
+Brothers Grimm
+Hans Christian Andersen
+Cinderella
+Snow White
+Little Red Riding Hood
+Hansel and Gretel
+Rapunzel
+Sleeping Beauty
+Rumpelstiltskin
+Aesop's Fables
+The Tortoise and the Hare
+Santa Claus
+Easter Bunny
+Tooth fairy
+Halloween
+Day of the Dead
+Christmas tree
+Diwali
+Chinese New Year
+Holi
+Hanukkah
+Ramadan
+Thanksgiving
+Carnival
+Rio Carnival
+Mardi Gras
+Burning Man
+Glastonbury Festival
+Woodstock
+April Fools' Day
+Valentine's Day
+Guy Fawkes Night
+Gunpowder Plot
+Friday the 13th
+Groundhog Day
+Midsummer
+Chinese zodiac
+Western astrology
+Ouija
+Feng shui
+Horseshoe
+Black cat
+Charles Dickens
+Brontë family
+Jane Eyre
+Wuthering Heights
+Frankenstein
+Dracula
+Bram Stoker
+Edgar Allan Poe
+The Raven
+Arthur Conan Doyle
+Agatha Christie
+Hercule Poirot
+Miss Marple
+Lewis Carroll
+Alice's Adventures in Wonderland
+J. R. R. Tolkien
+The Hobbit
+C. S. Lewis
+The Chronicles of Narnia
+J. K. Rowling
+Roald Dahl
+Charlie and the Chocolate Factory
+Dr. Seuss
+Winnie-the-Pooh
+Peter Pan
+The Wonderful Wizard of Oz
+The Little Prince
+Pinocchio
+Treasure Island
+Robinson Crusoe
+Gulliver's Travels
+Moby-Dick
+The Adventures of Tom Sawyer
+Mark Twain
+Ernest Hemingway
+F. Scott Fitzgerald
+The Great Gatsby
+George Orwell
+Animal Farm
+Aldous Huxley
+Brave New World
+Fahrenheit 451
+The Catcher in the Rye
+Of Mice and Men
+The Grapes of Wrath
+Leo Tolstoy
+War and Peace
+Anna Karenina
+Fyodor Dostoevsky
+Crime and Punishment
+Franz Kafka
+The Metamorphosis
+Victor Hugo
+Les Misérables
+The Hunchback of Notre-Dame
+Alexandre Dumas
+The Three Musketeers
+The Count of Monte Cristo
+Jules Verne
+Twenty Thousand Leagues Under the Seas
+Around the World in Eighty Days
+H. G. Wells
+The War of the Worlds
+The Time Machine
+Isaac Asimov
+Three Laws of Robotics
+Philip K. Dick
+Douglas Adams
+The Hitchhiker's Guide to the Galaxy
+42 (number)
+Terry Pratchett
+Discworld
+Stephen King
+Gabriel García Márquez
+Miguel de Cervantes
+Dante Alighieri
+Geoffrey Chaucer
+The Canterbury Tales
+John Milton
+Paradise Lost
+Oscar Wilde
+The Picture of Dorian Gray
+Emily Dickinson
+Walt Whitman
+Robert Frost
+Haiku
+Sonnet
+Limerick (poetry)
+Nobel Prize in Literature
+Booker Prize
+Pulitzer Prize
+Samuel Johnson
+Encyclopædia Britannica
+Johannes Gutenberg
+Library
+Dewey Decimal Classification
+Wolfgang Amadeus Mozart
+Ludwig van Beethoven
+Antonio Vivaldi
+Swan Lake
+The Nutcracker
+Frédéric Chopin
+Richard Wagner
+Der Ring des Nibelungen
+Giuseppe Verdi
+La traviata
+Carmen
+The Magic Flute
+Orchestra
+Violin
+Stradivarius
+Cello
+Guitar
+Fender Stratocaster
+Drum kit
+Saxophone
+Trumpet
+Harp
+Bagpipes
+Sitar
+Theremin
+Accordion
+Pipe organ
+Ukulele
+Banjo
+Harmonica
+Moog synthesizer
+Blues
+Rock and roll
+Punk rock
+Heavy metal music
+Hip hop music
+Reggae
+Disco
+Country music
+Flamenco
+Tango
+Salsa (dance)
+Ballet
+Waltz
+Abbey Road
+Michael Jackson
+Thriller (album)
+Bohemian Rhapsody
+David Bowie
+Bob Dylan
+Bob Marley
+Jimi Hendrix
+Nirvana (band)
+Pink Floyd
+The Dark Side of the Moon
+Led Zeppelin
+ABBA
+Eurovision Song Contest
+Frank Sinatra
+Louis Armstrong
+Miles Davis
+Johnny Cash
+Dolly Parton
+Aretha Franklin
+Freddie Mercury
+27 Club
+Live Aid
+Grammy Award
+Vinyl record
+Compact disc
+Cassette tape
+Walkman
+iPod
+Spotify
+Jukebox
+Gramophone record
+Karaoke
+Busking
+National anthem
+Happy Birthday to You
+Charlie Chaplin
+Marilyn Monroe
+Audrey Hepburn
+Alfred Hitchcock
+Psycho (1960 film)
+Stanley Kubrick
+2001: A Space Odyssey
+Steven Spielberg
+Jaws (film)
+E.T. the Extra-Terrestrial
+Darth Vader
+Casablanca (film)
+Citizen Kane
+Gone with the Wind (film)
+The Wizard of Oz (1939 film)
+Avatar (2009 film)
+Pulp Fiction
+Back to the Future
+Ghostbusters
+Indiana Jones
+James Bond
+Dr. No (film)
+Godzilla
+King Kong
+Frankenstein (1931 film)
+Nosferatu
+Metropolis (1927 film)
+Walt Disney
+Mickey Mouse
+Snow White and the Seven Dwarfs (1937 film)
+The Lion King
+Toy Story
+Spirited Away
+My Neighbor Totoro
+Hayao Miyazaki
+Bugs Bunny
+Tom and Jerry
+Scooby-Doo
+Muppets
+Doctor Who
+Star Trek
+Monty Python
+Mr. Bean
+Friends
+Seinfeld
+Game of Thrones
+Breaking Bad
+Oscars
+Hollywood
+Hollywood Sign
+Silent film
+Technicolor
+3D film
+Cinema of Japan
+Marvel Comics
+DC Comics
+Iron Man
+Captain America
+Hulk
+The Joker
+Tintin
+Asterix
+Peanuts
+Snoopy
+Garfield
+Calvin and Hobbes
+Pikachu
+Hello Kitty
+Barbie
+Rubik's Cube
+Teddy bear
+Yo-yo
+Frisbee
+Hula hoop
+Slinky
+Etch A Sketch
+Play-Doh
+Monopoly (game)
+Scrabble
+Deep Blue (chess computer)
+Go (game)
+Backgammon
+Mahjong
+Dominoes
+Playing card
+Blackjack
+Roulette
+Dice
+Tic-tac-toe
+Sudoku
+Crossword
+Jigsaw puzzle
+Space Invaders
+Super Mario
+Donkey Kong
+Minecraft
+Fortnite
+Sonic the Hedgehog
+Atari
+Game Boy
+Arcade game
+Pong
