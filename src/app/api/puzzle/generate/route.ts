@@ -2,6 +2,13 @@ import { NextRequest, NextResponse } from 'next/server';
 import { PuzzleGenerator } from '../../../../../lib/puzzleGenerator';
 
 export async function POST(request: NextRequest) {
+  // Generating a puzzle consumes articles and reveals future answers, so it is
+  // restricted to callers holding the cron secret.
+  const secret = process.env.CRON_SECRET;
+  if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
   try {
     // Parse request body
     const body = await request.json();

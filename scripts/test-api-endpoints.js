@@ -12,6 +12,7 @@ async function testAPIEndpoints() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
+        'Authorization': `Bearer ${process.env.CRON_SECRET}`,
       },
       body: JSON.stringify({ date: '2024-01-21' })
     });
@@ -47,6 +48,7 @@ async function testAPIEndpoints() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
+        'Authorization': `Bearer ${process.env.CRON_SECRET}`,
       },
       body: JSON.stringify({ date: '2024-01-21' })
     });
@@ -67,6 +69,7 @@ async function testAPIEndpoints() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
+        'Authorization': `Bearer ${process.env.CRON_SECRET}`,
       },
       body: JSON.stringify({ date: 'invalid-date' })
     });

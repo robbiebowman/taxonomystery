@@ -27,8 +27,7 @@ export async function GET(
       return NextResponse.json(
         { 
           error: 'Puzzle not found for the specified date',
-          date: date,
-          suggestion: 'Use the /api/puzzle/generate endpoint to create a puzzle for this date'
+          date: date
         },
         { status: 404 }
       );
