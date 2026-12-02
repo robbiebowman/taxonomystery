@@ -1,3 +1,4 @@
+import { wikiFetch } from './wikipediaHttp';
 interface WikipediaCategory {
   title: string;
 }
@@ -39,7 +40,6 @@ export class WikipediaClient {
   private readonly baseUrl = 'https://en.wikipedia.org/w/api.php';
   private readonly wikidataUrl = 'https://www.wikidata.org/w/api.php';
   private readonly restApiUrl = 'https://en.wikipedia.org/api/rest_v1';
-  private readonly userAgent = process.env.WIKIPEDIA_USER_AGENT || 'TaxonomyMystery/1.0';
 
   async getCategories(title: string): Promise<string[]> {
     const url = new URL(this.baseUrl);
@@ -52,13 +52,7 @@ export class WikipediaClient {
     url.searchParams.set('origin', '*'); // CORS support
 
     try {
-      const response = await this.retryRequest(() => 
-        fetch(url.toString(), {
-          headers: {
-            'User-Agent': this.userAgent
-          }
-        })
-      );
+      const response = await wikiFetch(url.toString());
 
       if (!response.ok) {
         throw new Error(`Wikipedia API error: ${response.status}`);
@@ -95,13 +89,7 @@ export class WikipediaClient {
     url.searchParams.set('origin', '*'); // CORS support
 
     try {
-      const response = await this.retryRequest(() =>
-        fetch(url.toString(), {
-          headers: {
-            'User-Agent': this.userAgent
-          }
-        })
-      );
+      const response = await wikiFetch(url.toString());
 
       if (!response.ok) {
         throw new Error(`Wikidata API error: ${response.status}`);
@@ -133,13 +121,7 @@ export class WikipediaClient {
     const url = `${this.restApiUrl}/page/summary/${encodedTitle}`;
 
     try {
-      const response = await this.retryRequest(() =>
-        fetch(url, {
-          headers: {
-            'User-Agent': this.userAgent
-          }
-        })
-      );
+      const response = await wikiFetch(url);
 
       if (!response.ok) {
         // If the article doesn't exist or we get a 404, return empty result
@@ -196,26 +178,5 @@ export class WikipediaClient {
     ];
 
     return !bannedPatterns.some(pattern => pattern.test(category));
-  }
-
-  private async retryRequest(fn: () => Promise<Response>, maxRetries = 3): Promise<Response> {
-    let lastError: Error;
-
-    for (let attempt = 1; attempt <= maxRetries; attempt++) {
-      try {
-        const response = await fn();
-        return response;
-      } catch (error) {
-        lastError = error as Error;
-        
-        if (attempt < maxRetries) {
-          const delay = Math.pow(2, attempt) * 1000; // Exponential backoff
-          console.log(`API request failed, retrying in ${delay}ms (attempt ${attempt}/${maxRetries})`);
-          await new Promise(resolve => setTimeout(resolve, delay));
-        }
-      }
-    }
-
-    throw lastError!;
   }
 }

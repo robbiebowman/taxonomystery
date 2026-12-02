@@ -1,7 +1,8 @@
+import { wikiFetch } from './wikipediaHttp';
+
 const WIKIPEDIA_API_ENDPOINT = 'https://en.wikipedia.org/w/api.php';
 const WIKIPEDIA_SUMMARY_ENDPOINT = 'https://en.wikipedia.org/api/rest_v1/page/summary';
 
-const wikipediaUserAgent = process.env.WIKIPEDIA_USER_AGENT || 'Taxonomystery/1.0 (scripts/seed-articles-search)';
 
 export interface ResolvedWikipediaArticle {
   originalTitle: string;
@@ -30,12 +31,7 @@ export async function resolveWikipediaArticle(query: string): Promise<ResolvedWi
   searchUrl.searchParams.set('utf8', '1');
   searchUrl.searchParams.set('srlimit', '1');
 
-  const response = await fetch(searchUrl.toString(), {
-    headers: {
-      'User-Agent': wikipediaUserAgent,
-      'Accept': 'application/json'
-    }
-  });
+  const response = await wikiFetch(searchUrl.toString());
 
   if (!response.ok) {
     throw new Error(`Wikipedia search failed with status ${response.status}`);
@@ -67,13 +63,7 @@ export async function resolveWikipediaArticle(query: string): Promise<ResolvedWi
 export async function fetchWikipediaSummaryStatus(title: string): Promise<number> {
   const encodedTitle = encodeURIComponent(title.replace(/ /g, '_'));
   const summaryUrl = `${WIKIPEDIA_SUMMARY_ENDPOINT}/${encodedTitle}`;
-  const response = await fetch(summaryUrl, {
-    headers: {
-      'User-Agent': wikipediaUserAgent,
-      'Accept': 'application/json'
-    },
-    redirect: 'follow'
-  });
+  const response = await wikiFetch(summaryUrl, { redirect: 'follow' });
 
   return response.status;
 }
