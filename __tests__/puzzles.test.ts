@@ -1,5 +1,6 @@
 import { PuzzlesRepository } from '../lib/db/puzzles';
 import { cleanupDatabase, insertTestArticles, mockPuzzleArticles } from './test-utils';
+import { PuzzleArticle } from '../lib/db/types';
 
 describe('PuzzlesRepository', () => {
   let repository: PuzzlesRepository;
@@ -31,7 +32,7 @@ describe('PuzzlesRepository', () => {
     };
   }
 
-  const withOptionalFields = (articles: typeof mockPuzzleArticles) =>
+  const withOptionalFields = (articles: PuzzleArticle[]) =>
     articles.map(article => ({
       ...article,
       snippet: article.snippet ?? null,

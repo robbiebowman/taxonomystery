@@ -76,7 +76,7 @@ export class PuzzleGenerator {
 
       const selectedArticles = await this.articleSelector.selectUnusedArticles(batchSize, excludedIds);
       if (selectedArticles.length === 0) {
-        throw new Error('No more unused articles available');
+        throw new Error('No articles available');
       }
 
       console.log(`  🌐 Fetching metadata for ${selectedArticles.length} articles...`);

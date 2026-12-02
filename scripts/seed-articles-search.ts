@@ -1,14 +1,30 @@
 #!/usr/bin/env tsx
 
 import fs from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import 'dotenv/config';
+import { config as loadEnv } from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
 import { resolveWikipediaArticle } from '../lib/wikiSearch';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+
+const envSearchOrder = ['.env.local', '.env'];
+let envLoaded = false;
+for (const candidate of envSearchOrder) {
+  const candidatePath = path.resolve(process.cwd(), candidate);
+  if (existsSync(candidatePath)) {
+    loadEnv({ path: candidatePath, override: true });
+    envLoaded = true;
+    break;
+  }
+}
+
+if (!envLoaded) {
+  loadEnv();
+}
 
 async function seedArticlesFromSearch() {
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -16,7 +32,7 @@ async function seedArticlesFromSearch() {
 
   if (!supabaseUrl || !supabaseKey) {
     console.error('❌ Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY environment variables');
-    console.error('Make sure you have a .env.local file with your production Supabase credentials');
+    console.error('Make sure you have a .env.local or .env file with your Supabase credentials');
     process.exit(1);
   }
 
@@ -42,9 +58,32 @@ async function seedArticlesFromSearch() {
 
   console.log(`📖 Found ${requestedTitles.length} requested articles`);
 
+  // Page through existing titles: PostgREST caps each response at 1000 rows.
+  const existingTitles = new Set<string>();
+  const pageSize = 1000;
+  for (let from = 0; ; from += pageSize) {
+    const { data, error } = await supabase
+      .from('articles')
+      .select('title')
+      .order('id')
+      .range(from, from + pageSize - 1);
+
+    if (error) {
+      console.error('❌ Failed to fetch existing articles:', error.message);
+      process.exit(1);
+    }
+
+    for (const row of data ?? []) existingTitles.add(row.title);
+    if (!data || data.length < pageSize) break;
+  }
+  console.log(`🗄️ ${existingTitles.size} articles already in the database`);
+
+  const titlesToResolve = [...new Set(requestedTitles)].filter((title) => !existingTitles.has(title));
+  console.log(`🔎 Resolving ${titlesToResolve.length} titles not already present`);
+
   const resolved: Array<NonNullable<Awaited<ReturnType<typeof resolveWikipediaArticle>>>> = [];
 
-  for (const title of requestedTitles) {
+  for (const title of titlesToResolve) {
     try {
       const result = await resolveWikipediaArticle(title);
 
@@ -83,17 +122,6 @@ async function seedArticlesFromSearch() {
 
   const uniqueArticles = Array.from(uniqueByTitle.values());
 
-  const { data: existingArticles, error: existingError } = await supabase
-    .from('articles')
-    .select('title');
-
-  if (existingError) {
-    console.error('❌ Failed to fetch existing articles:', existingError.message);
-    process.exit(1);
-  }
-
-  const existingTitles = new Set((existingArticles ?? []).map((article) => article.title));
-
   const newRecords = uniqueArticles
     .filter((article) => !existingTitles.has(article.resolvedTitle))
     .map((article) => ({
@@ -114,7 +142,7 @@ async function seedArticlesFromSearch() {
     const batch = newRecords.slice(i, i + batchSize);
     const { data, error } = await supabase
       .from('articles')
-      .insert(batch)
+      .upsert(batch, { onConflict: 'title', ignoreDuplicates: true })
       .select('id');
 
     if (error) {

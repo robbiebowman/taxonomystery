@@ -1,47 +1,52 @@
 import { ArticlesRepository } from './db/articles';
 import { Article } from './db/types';
 
-// interface ArticleCandidate {
-//   id: number;
-//   title: string;
-//   used_count: number;
-// }
-
 export class ArticleSelector {
   private articlesRepo = new ArticlesRepository();
 
+  /**
+   * Select articles for a puzzle, preferring the least-used ones.
+   *
+   * Never-used articles always come first. Once the pool is exhausted the
+   * selector falls back to the next-least-used tier, so the game cycles through
+   * the pool again instead of failing.
+   */
   async selectUnusedArticles(count: number = 10, excludeIds: number[] = []): Promise<Article[]> {
-    // Get all unused articles
-    let unusedArticles = await this.getUnusedArticles();
+    const excludeSet = new Set(excludeIds);
+    const candidates = (await this.articlesRepo.getRandomUnusedArticles(5000))
+      .filter(article => !excludeSet.has(article.id));
 
-    // Filter out excluded articles
-    if (excludeIds.length > 0) {
-      const excludeSet = new Set(excludeIds);
-      unusedArticles = unusedArticles.filter(article => !excludeSet.has(article.id));
-    }
-    
-    // Check if we have enough unused articles
-    if (unusedArticles.length < count) {
+    if (candidates.length < count) {
       throw new Error(
-        `Insufficient unused articles available. Need ${count}, but only ${unusedArticles.length} remain unused.`
+        `Insufficient articles available. Need ${count}, but only ${candidates.length} candidates remain.`
       );
     }
 
-    // Randomly select the required number of articles
-    return this.randomSample(unusedArticles, count);
+    return ArticleSelector.pickLeastUsed(candidates, count);
   }
 
-  private async getUnusedArticles(): Promise<Article[]> {
-    // Using the existing getRandomUnusedArticles method, but get a large number
-    // and filter for truly unused ones (used_count = 0)
-    const candidates = await this.articlesRepo.getRandomUnusedArticles(5000);
-    
-    // Filter to only truly unused articles
-    return candidates.filter(article => article.used_count === 0);
+  /** Take `count` articles, lowest used_count first, random within each tier. */
+  static pickLeastUsed(articles: Article[], count: number): Article[] {
+    const tiers = new Map<number, Article[]>();
+    for (const article of articles) {
+      const tier = tiers.get(article.used_count) ?? [];
+      tier.push(article);
+      tiers.set(article.used_count, tier);
+    }
+
+    const ordered = [...tiers.keys()]
+      .sort((a, b) => a - b)
+      .flatMap(usedCount => ArticleSelector.shuffle(tiers.get(usedCount)!));
+
+    return ordered.slice(0, count);
   }
 
-  private randomSample<T>(array: T[], count: number): T[] {
-    const shuffled = [...array].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, count);
+  private static shuffle<T>(array: T[]): T[] {
+    const result = [...array];
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
   }
 }
